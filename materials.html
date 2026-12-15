@@ -1,0 +1,1252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Materials & Finishes | Greenwood Kitchens</title>
+
+    <meta name="description"
+        content="Explore premium kitchen and wardrobe materials, plywood, HDHMR, laminates, acrylic finishes, veneers, hardware and colour collections at Greenwood Kitchens, Bengaluru.">
+
+    <meta name="keywords"
+        content="kitchen materials Bengaluru, wardrobe materials, modular kitchen finishes, plywood, HDHMR, acrylic laminate, kitchen hardware">
+
+    <link rel="icon" href="images/logo.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* =========================================
+           MATERIALS PAGE STYLES
+        ========================================= */
+
+        .materials-intro {
+            max-width: 760px;
+            margin-bottom: 38px;
+        }
+
+        .materials-intro p {
+            line-height: 1.8;
+        }
+
+        .material-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .material-card {
+            background: #fff;
+            border: 1px solid #e9e6df;
+            padding: 28px;
+            border-radius: 12px;
+            transition: all .3s ease;
+            height: 100%;
+        }
+
+        .material-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, .07);
+            border-color: #b08a5b;
+        }
+
+        .material-number {
+            font-size: 12px;
+            color: #a17c4e;
+            letter-spacing: 2px;
+            font-weight: 600;
+            margin-bottom: 17px;
+            display: block;
+        }
+
+        .material-card h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .material-card p {
+            color: #777;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 18px;
+        }
+
+        .material-tag {
+            display: inline-block;
+            padding: 7px 12px;
+            background: #f3f0e9;
+            color: #65543e;
+            font-size: 11px;
+            font-weight: 600;
+            border-radius: 30px;
+        }
+
+        .material-label {
+            display: inline-block;
+            color: #a17c4e;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        /* Colour palette */
+
+        .palette-heading {
+            margin: 45px 0 22px;
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            font-weight: 500;
+        }
+
+        .palette-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+
+        .palette-item {
+            transition: transform .3s ease;
+        }
+
+        .palette-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .swatch {
+            height: 115px;
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 12px;
+            border: 1px solid rgba(0, 0, 0, .08);
+            box-shadow: 0 3px 12px rgba(0, 0, 0, .05);
+            transition: box-shadow .3s ease;
+        }
+
+        .palette-item:hover .swatch {
+            box-shadow: 0 10px 22px rgba(0, 0, 0, .13);
+        }
+
+        .palette-item b {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .palette-item small {
+            display: block;
+            margin-top: 4px;
+            color: #999;
+            font-size: 11px;
+        }
+
+        /* Application sections */
+
+        .application-box {
+            padding: 32px;
+            border-radius: 12px;
+            background: #fff;
+            border: 1px solid #e9e6df;
+        }
+
+        .application-box h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .application-box p {
+            color: #777;
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        .application-box ul {
+            padding-left: 20px;
+            margin-top: 18px;
+        }
+
+        .application-box li {
+            margin-bottom: 10px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .material-note {
+            margin-top: 30px;
+            padding: 22px 25px;
+            background: #f3f0e9;
+            border-left: 3px solid #b08a5b;
+            border-radius: 4px;
+        }
+
+        .material-note p {
+            color: #665c4e;
+            font-size: 13px;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        .material-section-heading {
+            margin-top: 65px;
+        }
+
+        @media(max-width:900px) {
+            .material-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .palette-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media(max-width:600px) {
+            .material-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .palette-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 16px;
+            }
+
+            .swatch {
+                height: 90px;
+            }
+
+            .application-box {
+                padding: 22px;
+            }
+
+            .palette-heading {
+                font-size: 21px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="nav">
+        <div class="wrap">
+
+            <a class="brand" href="index.html">
+                <img src="images/logo.svg" alt="Greenwood Kitchens">
+                <span class="bn">
+                    Greenwood
+                    <small>KITCHENS & INTERIORS</small>
+                </span>
+            </a>
+
+            <button class="burger" aria-label="Menu" aria-expanded="false">
+                &#9776;
+            </button>
+
+            <nav aria-label="Main">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+
+                    <li class="has-sub">
+                        <a href="services.html">Services</a>
+
+                        <div class="sub">
+                            <div>
+                                <a href="modular-kitchens.html">
+                                    Modular Kitchens<em>3D</em>
+                                </a>
+
+                                <a href="wardrobes.html">
+                                    Wardrobes & Storage<em>3D</em>
+                                </a>
+
+                                <a href="living-interiors.html">
+                                    Living & Bedroom Interiors<em>3D</em>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="process.html">Process</a></li>
+                    <li><a href="materials.html" class="on">Materials</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a class="cta" href="contact.html">Contact us</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- PAGE HEADING -->
+
+    <div class="pagehead">
+        <div class="wrap">
+            <span class="crumb">Home / Materials & Finishes</span>
+
+            <h1>Materials & Finishes</h1>
+
+            <p>
+                Thoughtfully selected materials, beautiful finishes and
+                quality hardware for kitchens, wardrobes and modern interiors.
+            </p>
+        </div>
+    </div>
+
+
+    <!-- INTRODUCTION -->
+
+    <section>
+        <div class="wrap">
+
+            <div class="materials-intro">
+                <span class="material-label">Our Material Selection</span>
+
+                <h2>Quality materials. Beautiful possibilities.</h2>
+
+                <p>
+                    Every beautiful interior begins with the right materials.
+                    At Greenwood Kitchens, we explore different board types,
+                    surface finishes, colours and hardware to create furniture
+                    that combines functionality, aesthetics and durability.
+                    From modular kitchens to customised wardrobes and complete
+                    home interiors, every material is selected according to
+                    its intended application.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- 01 BOARD AND CORE MATERIALS -->
+
+    <section class="alt">
+        <div class="wrap">
+
+            <div class="head">
+                <div>
+                    <span class="num">01 / BOARD AND CORE MATERIALS</span>
+
+                    <h2>Built on solid foundations</h2>
+
+                    <p class="lead">
+                        The foundation of every cabinet, wardrobe and
+                        furniture unit is its core material. Explore
+                        commonly used boards for different applications.
+                    </p>
+                </div>
+            </div>
+
+            <div class="material-grid">
+
+                <div class="material-card">
+                    <span class="material-number">01</span>
+                    <h3>BWP Plywood</h3>
+                    <p>
+                        Boiling waterproof plywood designed for applications
+                        that require enhanced resistance to water and moisture.
+                        Commonly considered for kitchen cabinets and sink units.
+                    </p>
+                    <span class="material-tag">Kitchen Carcass</span>
+                </div>
+
+                <div class="material-card">
+                    <span class="material-number">02</span>
+                    <h3>BWR Plywood</h3>
+                    <p>
+                        Boiling water-resistant plywood suitable for various
+                        interior furniture applications where moisture
+                        resistance is important.
+                    </p>
+                    <span class="material-tag">Kitchen & Wardrobes</span>
+                </div>
+
+                <div class="material-card">
+                    <span class="material-number">03</span>
+                    <h3>HDHMR Boards</h3>
+                    <p>
+                        High-density, moisture-resistant boards with a
+                        smooth surface, suitable for selected furniture
+                        and shutter applications.
+                    </p>
+                    <span class="material-tag">Shutters & Cabinets</span>
+                </div>
+
+                <div class="material-card">
+                    <span class="material-number">04</span>
+                    <h3>MDF Boards</h3>
+                    <p>
+                        Medium-density fibreboard with a uniform,
+                        smooth surface. Suitable for decorative,
+                        routed and painted furniture components.
+                    </p>
+                    <span class="material-tag">Decorative Shutters</span>
+                </div>
+
+                <div class="material-card">
+                    <span class="material-number">05</span>
+                    <h3>Pre-laminated Particle Board</h3>
+                    <p>
+                        Factory-finished boards available in various
+                        colours and patterns. A practical choice for
+                        modular furniture and storage units.
+                    </p>
+                    <span class="material-tag">Wardrobe Interiors</span>
+                </div>
+
+                <div class="material-card">
+                    <span class="material-number">06</span>
+                    <h3>Commercial Plywood</h3>
+                    <p>
+                        A versatile plywood option used in general
+                        furniture and interior applications in
+                        appropriate dry conditions.
+                    </p>
+                    <span class="material-tag">General Furniture</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- 02 KITCHEN MATERIALS -->
+
+    <section>
+        <div class="wrap">
+
+            <div class="head">
+                <div>
+                    <span class="num">02 / KITCHEN MATERIALS</span>
+
+                    <h2>Materials for the heart of your home</h2>
+
+                    <p class="lead">
+                        Every kitchen requires a balance of practical
+                        construction, easy maintenance and attractive
+                        finishes. We consider materials for different
+                        kitchen components.
+                    </p>
+                </div>
+            </div>
+
+            <div class="material-grid">
+
+                <div class="material-card">
+                    <span class="material-number">KITCHEN / 01</span>
+                    <h3>Base Cabinet Materials</h3>
+                    <p>
+                        Suitable plywood and other board options selected
+                        for base cabinets, drawer units and storage spaces.
+                    </p>
+                    <span class="material-tag">Base Units</span>
+                </div>
+
+                <div class="material-card">
+                    <span class="material-number">KITCHEN / 02</span>
+                    <h3>Wall Cabinet Materials</h3>
+                    <p>
+                        Carefully selected boards for overhead cabinets,
+                        storage compartments and wall-mounted units.
+                    </p>
+                    <span class="material-tag">Wall Units</span>
+                </div>
+
+                <div class="material-card">
+                    <span class="material-number">KITCHEN / 03</span>
+                    <h3>Shutter Finishes</h3>
+                    <p>
+                        Choose from laminate, acrylic, membrane, veneer
+                        and painted finishes to complement your kitchen.
+                    </p>
+                    <span class="material-tag">Kitchen Shutters</span>
+                </div>
+
+                <div class="material-card">
+                    <span class="material-number">KITCHEN / 04</span>
+                    <h3>Drawer Systems</h3>
+                    <p>
+                        Modern drawer systems with smooth movement,
+                        organised storage and convenient accessibility.
+                    </p>
+                    <span class="material-tag">Storage Solutions</span>
+                </div>
+
+                <div class="material-card">
+                    <span class="material-number">KITCHEN / 05</span>
+                    <h3>Back Panels & Shelves</h3>
+                    <p>
+                        Appropriate board options for shelves, cabinet
+                        backs and internal kitchen storage components.
+                    </p>
+                    <span class="material-tag">Internal Components</span>
+                </div>
+
+                <div class="material-card">
+                    <span class="material-number">KITCHEN / 06</span>
+                    <h3>Countertop Materials</h3>
+                    <p>
+                        Quartz, natural granite and solid-surface
+                        options for attractive and functional worktops.
+                    </p>
+                    <span class="material-tag">Kitchen Countertops</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- 03 WARDROBE MATERIALS -->
+
+    <section class="alt">
+        <div class="wrap">
+
+            <div class="head">
+                <div>
+                    <span class="num">03 / WARDROBE MATERIALS</span>
+
+                    <h2>Designed for organised living</h2>
+
+                    <p class="lead">
+                        Create wardrobes that combine smart storage,
+                        attractive shutters and practical internal
+                        organisation.
+                    </p>
+                </div>
+            </div>
+
+            <div class="material-grid">
+
+                <div class="material-card">
+                    <span class="material-number">WARDROBE / 01</span>
+                    <h3>Wardrobe Carcass</h3>
+                    <p>
+                        Plywood, HDHMR and pre-laminated board options
+                        for wardrobe structures and internal compartments.
+                    </p>
+                    <span class="material-tag">Main Structure</span>
+                </div>
+
+                <div class="material-card">
+                    <span class="material-number">WARDROBE / 02</span>
+                    <h3>Laminate Shutters</h3>
+                    <p>
+                        A wide selection of solid colours, wood textures
+                        and decorative patterns for everyday wardrobes.
+                    </p>
+                    <span class="material-tag">Shutter Finish</span>
+                </div>
+
+                <div class="material-card">
+                    <span class="material-number">WARDROBE / 03</span>
+                    <h3>Acrylic Shutters</h3>
+                    <p>
+                        Glossy and contemporary surfaces that give
+                        wardrobes a sleek and premium appearance.
+                    </p>
+                    <span class="material-tag">Premium Finish</span>
+                </div>
+
+                <div class="material-card">
+                    <span class="material-number">WARDROBE / 04</span>
+                    <h3>Veneer & PU Finish</h3>
+                    <p>
+                        Natural wood textures and sophisticated painted
+                        surfaces for customised wardrobe designs.
+                    </p>
+                    <span class="material-tag">Luxury Finish</span>
+                </div>
+
+                <div class="material-card">
+                    <span class="material-number">WARDROBE / 05</span>
+                    <h3>Glass & Mirror Shutters</h3>
+                    <p>
+                        Glass, mirror and framed shutter options that
+                        add elegance and visual appeal to wardrobes.
+                    </p>
+                    <span class="material-tag">Modern Designs</span>
+                </div>
+
+                <div class="material-card">
+                    <span class="material-number">WARDROBE / 06</span>
+                    <h3>Internal Organisers</h3>
+                    <p>
+                        Shelves, drawers, hanging sections, trouser
+                        racks and pull-out accessories for organised storage.
+                    </p>
+                    <span class="material-tag">Smart Storage</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- 04 SURFACE FINISHES -->
+
+    <section>
+        <div class="wrap">
+
+            <div class="head">
+                <div>
+                    <span class="num">04 / SURFACE FINISHES</span>
+
+                    <h2>Finishes that define your space</h2>
+
+                    <p class="lead">
+                        Explore a range of finishes that bring personality
+                        and character to kitchens, wardrobes and interiors.
+                    </p>
+                </div>
+            </div>
+
+            <div class="material-grid">
+
+                <div class="material-card">
+                    <h3>Laminate Finish</h3>
+                    <p>
+                        Available in matte, glossy, suede, textured
+                        and wood-grain patterns. A versatile option
+                        for everyday furniture.
+                    </p>
+                    <span class="material-tag">Kitchen & Wardrobe</span>
+                </div>
+
+                <div class="material-card">
+                    <h3>Acrylic Finish</h3>
+                    <p>
+                        A smooth, reflective surface offering a premium
+                        high-gloss appearance and contemporary styling.
+                    </p>
+                    <span class="material-tag">Premium Shutters</span>
+                </div>
+
+                <div class="material-card">
+                    <h3>PU Paint Finish</h3>
+                    <p>
+                        A painted surface available in a wide range
+                        of colours, offering sophisticated design
+                        possibilities.
+                    </p>
+                    <span class="material-tag">Custom Furniture</span>
+                </div>
+
+                <div class="material-card">
+                    <h3>Membrane Finish</h3>
+                    <p>
+                        Decorative finishes available in different
+                        colours, textures and routed door styles.
+                    </p>
+                    <span class="material-tag">Kitchen & Wardrobe</span>
+                </div>
+
+                <div class="material-card">
+                    <h3>Natural Veneer</h3>
+                    <p>
+                        Real wood veneer with unique grain patterns
+                        that bring warmth and natural beauty.
+                    </p>
+                    <span class="material-tag">Premium Interiors</span>
+                </div>
+
+                <div class="material-card">
+                    <h3>Glass Finish</h3>
+                    <p>
+                        Clear, tinted, frosted and decorative glass
+                        options for selected cabinet and wardrobe designs.
+                    </p>
+                    <span class="material-tag">Modern Interiors</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- 05 COLOUR PALETTES -->
+
+    <section class="alt">
+        <div class="wrap">
+
+            <div class="head">
+                <div>
+                    <span class="num">05 / COLOUR COLLECTIONS</span>
+
+                    <h2>Find your perfect shade</h2>
+
+                    <p class="lead">
+                        Colours have the power to transform a space.
+                        Explore our illustrative selection of contemporary
+                        shades and natural wood-inspired finishes.
+                    </p>
+                </div>
+            </div>
+
+
+            <!-- Nature shades -->
+
+            <h3 class="palette-heading">01. Nature-inspired shades</h3>
+
+            <div class="palette-grid">
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#0F3D36"></div>
+                    <b>Deep Spruce</b>
+                    <small>#0F3D36</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#7C8F7E"></div>
+                    <b>Sage Green</b>
+                    <small>#7C8F7E</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#B7C4A8"></div>
+                    <b>Soft Olive</b>
+                    <small>#B7C4A8</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#526B5D"></div>
+                    <b>Forest Green</b>
+                    <small>#526B5D</small>
+                </div>
+
+            </div>
+
+
+            <!-- Neutral shades -->
+
+            <h3 class="palette-heading">02. Elegant neutral shades</h3>
+
+            <div class="palette-grid">
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#FFFFFF"></div>
+                    <b>Pure White</b>
+                    <small>#FFFFFF</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#E8E1D4"></div>
+                    <b>Warm Cream</b>
+                    <small>#E8E1D4</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#D6C8B5"></div>
+                    <b>Sand Beige</b>
+                    <small>#D6C8B5</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#B8B0A3"></div>
+                    <b>Stone Grey</b>
+                    <small>#B8B0A3</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#D9D2C7"></div>
+                    <b>Ivory</b>
+                    <small>#D9D2C7</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#A69B8D"></div>
+                    <b>Mushroom</b>
+                    <small>#A69B8D</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#C5B5A2"></div>
+                    <b>Cashmere</b>
+                    <small>#C5B5A2</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#F2EBDD"></div>
+                    <b>Almond</b>
+                    <small>#F2EBDD</small>
+                </div>
+
+            </div>
+
+
+            <!-- Dark shades -->
+
+            <h3 class="palette-heading">03. Contemporary dark shades</h3>
+
+            <div class="palette-grid">
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#2B2B2B"></div>
+                    <b>Graphite</b>
+                    <small>#2B2B2B</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#202D3B"></div>
+                    <b>Midnight Blue</b>
+                    <small>#202D3B</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#2F4B5E"></div>
+                    <b>Slate Blue</b>
+                    <small>#2F4B5E</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#493B35"></div>
+                    <b>Espresso</b>
+                    <small>#493B35</small>
+                </div>
+
+            </div>
+
+
+            <!-- Wood finishes -->
+
+            <h3 class="palette-heading">04. Natural wood finishes</h3>
+
+            <div class="palette-grid">
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#D0A36E"></div>
+                    <b>Natural Oak</b>
+                    <small>#D0A36E</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#B08A5B"></div>
+                    <b>Golden Oak</b>
+                    <small>#B08A5B</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#6B4A2F"></div>
+                    <b>Walnut</b>
+                    <small>#6B4A2F</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#8A5A3B"></div>
+                    <b>Teak</b>
+                    <small>#8A5A3B</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#A87950"></div>
+                    <b>American Walnut</b>
+                    <small>#A87950</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#C49A6C"></div>
+                    <b>Honey Ash</b>
+                    <small>#C49A6C</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#70513D"></div>
+                    <b>Dark Oak</b>
+                    <small>#70513D</small>
+                </div>
+
+                <div class="palette-item">
+                    <div class="swatch" style="background:#C7B39A"></div>
+                    <b>Natural Ash</b>
+                    <small>#C7B39A</small>
+                </div>
+
+            </div>
+
+            <div class="material-note">
+                <p>
+                    <strong>Colour selection note:</strong>
+                    These colours are illustrative design references.
+                    Actual laminate, acrylic, veneer and PU colours,
+                    textures and patterns may vary depending on the
+                    manufacturer and physical sample.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- 06 HARDWARE AND ACCESSORIES -->
+
+    <section>
+        <div class="wrap">
+
+            <div class="head">
+                <div>
+                    <span class="num">06 / HARDWARE & ACCESSORIES</span>
+
+                    <h2>The details that make a difference</h2>
+
+                    <p class="lead">
+                        Quality fittings and intelligent accessories
+                        help make everyday kitchen and wardrobe usage
+                        more comfortable and convenient.
+                    </p>
+                </div>
+            </div>
+
+            <div class="material-grid">
+
+                <div class="material-card">
+                    <h3>Soft-close Hinges</h3>
+                    <p>
+                        Smooth and controlled cabinet door closing
+                        mechanisms for a comfortable experience.
+                    </p>
+                    <span class="material-tag">Kitchen Cabinets</span>
+                </div>
+
+                <div class="material-card">
+                    <h3>Drawer Channels</h3>
+                    <p>
+                        Smooth-running drawer channels available in
+                        different designs and load capacities.
+                    </p>
+                    <span class="material-tag">Kitchen & Wardrobes</span>
+                </div>
+
+                <div class="material-card">
+                    <h3>Tandem Drawers</h3>
+                    <p>
+                        Premium drawer systems that offer convenient
+                        access and organised kitchen storage.
+                    </p>
+                    <span class="material-tag">Kitchen Storage</span>
+                </div>
+
+                <div class="material-card">
+                    <h3>Kitchen Baskets</h3>
+                    <p>
+                        Stainless steel baskets, bottle pull-outs,
+                        corner units and kitchen organisers.
+                    </p>
+                    <span class="material-tag">Kitchen Accessories</span>
+                </div>
+
+                <div class="material-card">
+                    <h3>Wardrobe Accessories</h3>
+                    <p>
+                        Trouser racks, pull-down hangers, shoe racks,
+                        jewellery organisers and storage accessories.
+                    </p>
+                    <span class="material-tag">Wardrobe Storage</span>
+                </div>
+
+                <div class="material-card">
+                    <h3>Handles & Profiles</h3>
+                    <p>
+                        Modern handles, aluminium profiles, G-profile,
+                        J-profile and handleless design options.
+                    </p>
+                    <span class="material-tag">Design Details</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- 07 COUNTERTOPS -->
+
+    <section class="alt">
+        <div class="wrap">
+
+            <div class="head">
+                <div>
+                    <span class="num">07 / COUNTERTOP COLLECTIONS</span>
+
+                    <h2>Beautiful and functional countertops</h2>
+
+                    <p class="lead">
+                        The right countertop brings together the
+                        aesthetics and functionality of your kitchen.
+                    </p>
+                </div>
+            </div>
+
+            <div class="material-grid">
+
+                <div class="material-card">
+                    <h3>Quartz Countertops</h3>
+                    <p>
+                        Engineered stone surfaces available in different
+                        colours, patterns and finishes for contemporary kitchens.
+                    </p>
+                    <span class="material-tag">Modern Kitchens</span>
+                </div>
+
+                <div class="material-card">
+                    <h3>Granite Countertops</h3>
+                    <p>
+                        Natural stone featuring distinctive patterns
+                        and a durable surface for everyday kitchen use.
+                    </p>
+                    <span class="material-tag">Natural Stone</span>
+                </div>
+
+                <div class="material-card">
+                    <h3>Solid Surface</h3>
+                    <p>
+                        Versatile surface materials offering seamless-looking
+                        designs and a range of colour possibilities.
+                    </p>
+                    <span class="material-tag">Contemporary Kitchens</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- APPLICATION / MATERIAL SELECTION -->
+
+    <section>
+        <div class="wrap">
+
+            <div class="head">
+                <div>
+                    <span class="num">08 / OUR APPROACH</span>
+
+                    <h2>Choosing the right material for every space</h2>
+
+                    <p class="lead">
+                        Different areas of your home have different
+                        requirements. We help you select materials
+                        according to their intended use and design.
+                    </p>
+                </div>
+            </div>
+
+            <div class="material-grid">
+
+                <div class="application-box">
+                    <h3>For Kitchens</h3>
+
+                    <p>
+                        Kitchens need practical material combinations
+                        that consider moisture exposure, cleaning,
+                        daily usage and design preferences.
+                    </p>
+
+                    <ul>
+                        <li>Suitable carcass board selection</li>
+                        <li>Easy-to-maintain shutter finishes</li>
+                        <li>Functional storage accessories</li>
+                        <li>Appropriate countertop materials</li>
+                        <li>Quality hinges and drawer systems</li>
+                    </ul>
+                </div>
+
+                <div class="application-box">
+                    <h3>For Wardrobes</h3>
+
+                    <p>
+                        Wardrobes should offer smart storage,
+                        attractive finishes and convenient everyday access.
+                    </p>
+
+                    <ul>
+                        <li>Suitable boards for wardrobe structures</li>
+                        <li>Decorative laminate and acrylic shutters</li>
+                        <li>Veneer and painted finishes</li>
+                        <li>Mirror and glass design options</li>
+                        <li>Smart internal organisers and accessories</li>
+                    </ul>
+                </div>
+
+                <div class="application-box">
+                    <h3>For Complete Interiors</h3>
+
+                    <p>
+                        Living rooms and bedrooms deserve materials
+                        that complement the overall interior theme.
+                    </p>
+
+                    <ul>
+                        <li>Decorative wall panels</li>
+                        <li>TV unit finishes</li>
+                        <li>Custom storage solutions</li>
+                        <li>Natural wood textures</li>
+                        <li>Coordinated colour combinations</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CTA -->
+
+    <section class="cta">
+        <div class="wrap">
+
+            <h2>Let's create something beautiful together.</h2>
+
+            <p>
+                Not sure which material or finish is right for your home?
+                Book a free consultation. We will help you explore suitable
+                options and create a design that matches your style and needs.
+            </p>
+
+            <a class="btn" href="contact.html">
+                Book Free Consultation
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <div class="wrap">
+
+            <div class="cols">
+
+                <div>
+                    <a class="brand" href="index.html">
+                        <img src="images/logo.svg" alt="Greenwood Kitchens">
+
+                        <span class="bn">
+                            Greenwood
+                            <small>KITCHENS & INTERIORS</small>
+                        </span>
+                    </a>
+
+                    <p>
+                        Modular kitchens, wardrobes and complete interiors,
+                        designed and built for Bengaluru homes.
+                    </p>
+                </div>
+
+                <div>
+                    <h4>Company</h4>
+
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="process.html">Process</a></li>
+                        <li><a href="materials.html">Materials</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>3D Design Studio</h4>
+
+                    <ul>
+                        <li>
+                            <a href="modular-kitchens.html">
+                                Modular Kitchens
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="wardrobes.html">
+                                Wardrobes & Storage
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="living-interiors.html">
+                                Living & Bedroom Interiors
+                            </a>
+                        </li>
+
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Visit us</h4>
+
+                    <p>
+                        No.52, Post, Greenfield Enclave, Gulimangala,
+                        Huskur, Bengaluru, Karnataka 560099
+                    </p>
+
+                    <p style="margin-top:12px">
+                        +91 98765 43210
+                        <br>
+                        hello@greenwoodkitchens.in
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="copy">
+                <span>
+                    &copy; 2026 Greenwood Kitchens. All rights reserved.
+                </span>
+
+                <span>
+                    Mon to Sat, 10:00 am to 7:00 pm
+                </span>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- WHATSAPP FLOATING BUTTON -->
+
+    <a class="fab"
+        aria-label="Chat on WhatsApp"
+        href="https://wa.me/919876543210?text=Hello%20Greenwood%20Kitchens"
+        target="_blank"
+        rel="noopener">
+
+        <svg viewBox="0 0 24 24">
+            <path
+                d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.2.1.4.2.5.3.1.3.1.8-.1 1.4z" />
+        </svg>
+
+    </a>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/images.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
